@@ -1,0 +1,16 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Chess{% endblock %} | CSCI 565 Midterm Project</title>
+    {% include 'bootstrap_includes.html' %}
+    <link rel="stylesheet" href="{% static 'chess.css' %}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+    <h1 class="site-heading">CSCI 565: Midterm Project by Eduardo Ramirez</h1>
+
+    {% block content %}{% endblock %}
+</body>
+</html>

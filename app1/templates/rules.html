@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}Rules{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h2>Rules</h2>
+    <ul>
+        <li><b>Pawn:</b> Moves forward one square at a time, captures diagonally. The pawn can choose to move two spaces from its initial position on its very first move.</li>
+        <li><b>Rook:</b> Moves horizontally or vertically across any number of unoccupied squares.</li>
+        <li><b>Knight:</b> Moves in an "L" shape: two squares in one direction (horizontally or vertically) and then one square perpendicular to that. It is unique in that it can effectively 'jump' over other pieces.</li>
+        <li><b>Bishop:</b> Moves diagonally across any number of unoccupied squares. Each bishop is restricted to the color square it starts on.</li>
+        <li><b>Queen:</b> The Queen can move horizontally, vertically, or diagonally across any number of unoccupied squares, thus making it the most powerful piece on the board.</li>
+        <li><b>King:</b> Moves exactly one square in any direction. The king cannot move into a square that is 'under attack' of another enemy piece.</li>
+    </ul>
+</div>
+{% endblock %}

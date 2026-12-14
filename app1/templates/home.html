@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% block title %}Chess{% endblock %}
+
+{% block content %}
+<div id="chessboard">
+    <table>
+        {% for row in rows %}
+        <tr>
+            <th>{{ forloop.revcounter }}</th>
+            {% for square, piece in row %}
+            <td id="{{ square }}">{% autoescape off %}{{ piece }}{% endautoescape %}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+        <tr><th></th><th>a</th><th>b</th><th>c</th><th>d</th><th>e</th><th>f</th><th>g</th><th>h</th></tr>
+    </table>
+</div>
+
+<form method="post" action="{% url 'home' %}">
+    {% csrf_token %}
+    <div id="controls" class="container d-flex justify-content-center mt-3">
+        {{ form.src }}
+        {{ form.dst }}
+        <button type="submit" name="action" value="move" class="btn btn-primary mr-2">Move</button>
+        <button type="submit" name="action" value="reset" class="btn btn-primary" formnovalidate>Reset</button>
+    </div>
+</form>
+
+{% if form.errors %}
+<div class="alert alert-danger move-errors" role="alert">
+    <ul class="mb-0 pl-3">
+        {% for field in form %}{% for error in field.errors %}<li>{{ error }}</li>{% endfor %}{% endfor %}
+        {% for error in form.non_field_errors %}<li>{{ error }}</li>{% endfor %}
+    </ul>
+</div>
+{% endif %}
+{% endblock %}

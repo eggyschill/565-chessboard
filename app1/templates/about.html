@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}About{% endblock %}
+
+{% block content %}
+<div class="container">
+    <p><b>About Eduardo Ramirez</b></p>
+    <p>I am a computer science student currently learning web development, cyber security, operating systems, and software engineering (it's a lot this semester!!). I really love climbing so I'm particularly excited about the new climbing gym, The Stack, that just opened. I like logic puzzles, brain teasers, dumb shows, anime, music, and videogames. I have a loving girlfriend that supports me, and lots of good friends! I'm new to Chico as this is my third semester and I'm absolutely loving it here. I definitely need to get out more, but you know, that can be a struggle sometimes. My primary goal for this course is to comprehensively grasp the topics at hand so that, no matter the web tech I'm trying to implement, I have a solid foundation/platform to start from.</p>
+    <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-5">
+            <img src="{% static 'about.jpg' %}" class="img-fluid" alt="Eduardo Ramirez">
+        </div>
+    </div>
+</div>
+{% endblock %}

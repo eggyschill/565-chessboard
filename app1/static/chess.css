@@ -1,0 +1,68 @@
+/* stops the navbar shifting between pages */
+html {
+    overflow-y: scroll;
+}
+body {
+    padding: 40px;
+}
+table {
+    margin: auto;
+    border: 1px solid black;
+    background: tan;
+}
+h1, h2 {
+    text-align: center;
+}
+.site-heading {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+}
+td {
+    background: tan;
+    width: 60px;
+    height: 60px;
+    border: 1.5px solid black;
+    font-size: 60px;
+    line-height: 1;
+    text-align: center;
+    /* Added monospace font just in case of balooning size */
+    font-family: monospace;
+}
+p {
+    text-align: center;
+}
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+tr:nth-child(even) > td:nth-child(even) {
+    /* So this is counting the <th> header, which offsets it by 1. so evens are the odd, visually. same with the odds being the evens. */
+    background: chocolate;
+}
+tr:nth-child(odd) > td:nth-child(odd) {
+    background: chocolate;
+}
+/* center the form controls underneath our board*/
+#controls {
+    margin: 20px auto;
+    max-width: 400px;
+}
+.square-input {
+    width: 80px;
+    font-size: small;
+}
+.move-errors {
+    max-width: 400px;
+    margin: 0 auto 1rem auto;
+}
+.auth-card {
+    max-width: 420px;
+}
+/* make the logout button look like a link */
+.navbar .logout-button {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+}
