@@ -13,4 +13,4 @@ RUN useradd app && chown -R app /app
 USER app
 
 EXPOSE 8080
-CMD python manage.py migrate --noinput && gunicorn chessboard.wsgi:application --bind 0.0.0.0:${PORT:-8080}
+CMD python manage.py migrate --noinput && gunicorn chessboard.wsgi:application --bind 0.0.0.0:8080

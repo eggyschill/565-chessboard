@@ -9,6 +9,7 @@ ALLOWED_HOSTS = ["*"]
 
 # for hosts that put https in front of the app
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+# actually this does nothing in the VM so its bloat
 
 INSTALLED_APPS = [
     "django.contrib.admin",
